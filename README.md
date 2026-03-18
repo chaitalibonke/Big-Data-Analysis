@@ -182,3 +182,9 @@ This analysis was conducted as a business intelligence consulting
 project for Bag Corp. All data is proprietary to Bag Corp and is
 not included in this repository. This report is shared for
 portfolio purposes only.
+
+© 2025 Chaitali Bonke. All rights reserved.
+
+This repository and its contents are the intellectual property of Chaitali Bonke. No part of this project, including code, data, analysis, or documentation, may be reproduced, distributed, transmitted, or used in any form without prior written permission from the author.
+
+For permissions or inquiries, contact: chaitali.bonke@gmail.com
